@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -39,6 +40,18 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
 <div align="center">
 
