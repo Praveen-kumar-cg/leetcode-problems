@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## String
 |  |
 | ------- |
