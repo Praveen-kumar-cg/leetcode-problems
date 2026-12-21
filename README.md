@@ -23,6 +23,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +61,10 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0344-reverse-string) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
 <div align="center">
 
