@@ -14,16 +14,19 @@
 | [0344-reverse-string](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0709-to-lower-case) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Array
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
 |  |
 | ------- |
