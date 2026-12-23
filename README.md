@@ -26,6 +26,7 @@
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
+| [1672-richest-customer-wealth](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1672-richest-customer-wealth) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
 |  |
@@ -68,6 +69,10 @@
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
 <div align="center">
 
