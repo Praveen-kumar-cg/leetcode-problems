@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
+| [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## String
 |  |
@@ -73,6 +74,22 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1672-richest-customer-wealth) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
+## Number Theory
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
 <div align="center">
 
