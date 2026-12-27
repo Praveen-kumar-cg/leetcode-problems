@@ -24,6 +24,7 @@
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
@@ -96,6 +97,10 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1480-running-sum-of-1d-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
 <div align="center">
 
