@@ -9,6 +9,7 @@
 | [0509-fibonacci-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [2427-number-of-common-factors](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3894-traffic-signal-color](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -16,11 +17,13 @@
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0709-to-lower-case) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3894-traffic-signal-color](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3894-traffic-signal-color](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
