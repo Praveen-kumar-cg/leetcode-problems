@@ -30,6 +30,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Divide and Conquer
 |  |
@@ -50,6 +52,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 ## Counting
 |  |
 | ------- |
@@ -74,10 +77,12 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Binary Search
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0704-binary-search) |
 ## Matrix
 |  |
