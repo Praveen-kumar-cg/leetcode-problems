@@ -25,6 +25,7 @@
 | [0412-fizz-buzz](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3894-traffic-signal-color](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3894-traffic-signal-color) |
+| [3925-concatenate-array-with-reverse](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3925-concatenate-array-with-reverse) |
 ## Array
 |  |
 | ------- |
@@ -38,6 +39,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/1672-richest-customer-wealth) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3925-concatenate-array-with-reverse](https://github.com/Praveen-kumar-cg/leetcode-problems/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
